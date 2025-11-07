@@ -1,4 +1,11 @@
 import pandas as pd
+import numpy as np
+
+# 查看数据结构
+train_data = pd.read_csv('Train.csv')
+print('训练集形状:', train_data.shape)
+print('特征列:', train_data.columns.tolist())
+print('类别分布:', train_data['fall'].value_counts())
 
 # Part 1: Developing the model using the training data ---
 print("--- Part 1: Developing the model with training data ---")
